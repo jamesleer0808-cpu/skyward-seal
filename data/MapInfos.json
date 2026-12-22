@@ -2,7 +2,7 @@
 null,
 {"id":1,"expanded":true,"name":"World","order":1,"parentId":0,"scrollX":3010,"scrollY":5922},
 {"id":2,"expanded":true,"name":"Dawnhollow","order":3,"parentId":274,"scrollX":1350.5454545454545,"scrollY":798.5454545454546},
-{"id":3,"expanded":true,"name":"Brookfall","order":10,"parentId":274,"scrollX":1350.5454545454545,"scrollY":798.5454545454546},
+{"id":3,"expanded":false,"name":"Brookfall","order":10,"parentId":274,"scrollX":816,"scrollY":624},
 {"id":4,"expanded":false,"name":"Sunport","order":17,"parentId":274,"scrollX":1650.6666666666667,"scrollY":976},
 {"id":5,"expanded":true,"name":"Emberford","order":18,"parentId":274,"scrollX":0,"scrollY":0},
 {"id":6,"expanded":false,"name":"Tidewatch","order":19,"parentId":274,"scrollX":0,"scrollY":0},
@@ -291,7 +291,7 @@ null,
 {"id":289,"expanded":false,"name":"MAP289","order":11,"parentId":3,"scrollX":0,"scrollY":0,"quick":false},
 {"id":290,"expanded":false,"name":"MAP290","order":12,"parentId":3,"scrollX":0,"scrollY":0,"quick":false},
 {"id":291,"expanded":false,"name":"MAP291","order":13,"parentId":3,"scrollX":0,"scrollY":0,"quick":false},
-{"id":292,"expanded":false,"name":"item shop","order":14,"parentId":3,"scrollX":0,"scrollY":0,"quick":false},
+{"id":292,"expanded":false,"name":"weapon shop","order":14,"parentId":3,"scrollX":0,"scrollY":0,"quick":false},
 {"id":293,"expanded":false,"name":"item shop","order":15,"parentId":3,"scrollX":0,"scrollY":0,"quick":false},
 {"id":294,"expanded":false,"name":"inn","order":16,"parentId":3,"scrollX":0,"scrollY":0,"quick":false}
 ]
