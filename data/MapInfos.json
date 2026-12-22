@@ -1,7 +1,7 @@
 [
 null,
 {"id":1,"expanded":true,"name":"World","order":1,"parentId":0,"scrollX":3182,"scrollY":5638},
-{"id":2,"expanded":false,"name":"Dawnhollow","order":3,"parentId":274,"scrollX":1350.5454545454545,"scrollY":798.5454545454546},
+{"id":2,"expanded":true,"name":"Dawnhollow","order":3,"parentId":274,"scrollX":1350.5454545454545,"scrollY":798.5454545454546},
 {"id":3,"expanded":true,"name":"Brookfall","order":10,"parentId":274,"scrollX":816,"scrollY":624},
 {"id":4,"expanded":true,"name":"Sunport","order":17,"parentId":274,"scrollX":1650.6666666666667,"scrollY":976},
 {"id":5,"expanded":true,"name":"Emberford","order":24,"parentId":274,"scrollX":0,"scrollY":0},
