@@ -159,21 +159,3 @@ const main = new Main();
 main.run();
 
 //-----------------------------------------------------------------------------
-
-document.addEventListener("touchend", function() {
-  var el = document.documentElement;
-  if (!document.fullscreenElement && el.requestFullscreen) {
-    el.requestFullscreen().then(function() {
-      return screen.orientation.lock("landscape");
-    }).catch(function() {});
-  }
-});
-
-document.addEventListener("touchend", function() {
-  var el = document.documentElement;
-  if (!document.fullscreenElement && el.requestFullscreen) {
-    el.requestFullscreen().then(function() {
-      return screen.orientation.lock("landscape");
-    }).catch(function() {});
-  }
-});
